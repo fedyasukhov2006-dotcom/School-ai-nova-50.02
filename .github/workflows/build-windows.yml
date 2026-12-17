@@ -1,19 +1,19 @@
 name: School AI - Windows EXE
 
 on:
-     workflow_dispatch: {}
-    push:
-         branches:
-             - main
-         tags:
-             - "v*"
-
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    tags:
+      - «v*»
+      
 permissions:
-     contents: read
+  contents: read
 
 jobs:
-    build-windows:
-         runs-on: windows-latest
+  build-windows:
+    runs-on: windows-latest
 
 steps:
   - name: Download project files
