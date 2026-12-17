@@ -1,0 +1,7 @@
+node_modules/
+release/
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+school-ai-master-key.dpapi
